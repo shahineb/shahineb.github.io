@@ -7,6 +7,9 @@ author_profile: true
 
 ## Preprints
 
+
+<ins>S. Bouabid</ins>, P. Hassanzadeh, R. Ferrari. _Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections_ <br> arXiv, 2026. [link](https://arxiv.org/abs/2611.35198)
+
 S. Schöngart and co-authors including <ins>S. Bouabid</ins>. _FASTMIP-CMIP7: A Coordinated Multi-Emulator Ensemble for Rapid, Spatially Resolved Climate Projections under CMIP7 Scenarios_. <br> EGUsphere, 2026. [link](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6328/)
 
 C. Womack, <ins>S. Bouabid</ins>, X. Gao, J. Morris, A. Schlosser, G. Flierl, N. Selin. _Assessing spatially explicit sensitivities to scenario uncertainty through climate emulation_. <br> ESS Open Archive, 2026. [link](https://essopenarchive.org/doi/full/10.22541/essoar.15008111/v1)
